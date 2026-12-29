@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Python venv (unused by this project)
+.venv/
+
+# Environment files (use .env.example as template)
+.env
+.env.local
+.env.*.local
+
+# OS noise
+.DS_Store
+Thumbs.db
+*.log
+
+# Large design export
+*.zip

@@ -1,0 +1,93 @@
+export const PARTNER_UNIVERSITIES = [
+  {
+    id: "iit-dhanbad",
+    name: "IIT (ISM) Dhanbad",
+    type: "Institute of National Importance",
+    location: "Dhanbad, Jharkhand",
+    established: 1926,
+    incubationCenter: "Centre for Innovation, Incubation and Entrepreneurship (CIIE)",
+    focusAreas: ["Mining Tech", "Clean Energy", "Geo-Hydrology", "AI & Robotics"],
+    activeInnovations: 38,
+    facultyMentors: 42,
+    studentsInvolved: 280,
+    badge: "Premier Partner"
+  },
+  {
+    id: "bit-mesra",
+    name: "Birla Institute of Technology (BIT) Mesra",
+    type: "Deemed University",
+    location: "Ranchi, Jharkhand",
+    established: 1955,
+    incubationCenter: "BIT TBI (Technology Business Incubator)",
+    focusAreas: ["Agri-Tech", "Water Filtration", "Remote Sensing", "Biomedical Devices"],
+    activeInnovations: 45,
+    facultyMentors: 50,
+    studentsInvolved: 340,
+    badge: "Center of Excellence"
+  },
+  {
+    id: "nit-jamshedpur",
+    name: "National Institute of Technology (NIT) Jamshedpur",
+    type: "Institute of National Importance",
+    location: "Jamshedpur, Jharkhand",
+    established: 1960,
+    incubationCenter: "NITJ Technology Innovation Hub",
+    focusAreas: ["Industry 4.0", "Waste Recycling", "Smart Rural Grid", "EV Systems"],
+    activeInnovations: 31,
+    facultyMentors: 35,
+    studentsInvolved: 210,
+    badge: "Premier Partner"
+  },
+  {
+    id: "bau-ranchi",
+    name: "Birsa Agricultural University (BAU)",
+    type: "State Agricultural University",
+    location: "Kanke, Ranchi",
+    established: 1981,
+    incubationCenter: "Agri-Business Incubation Centre (R-ABI)",
+    focusAreas: ["Lac Cultivation", "Millets Promotion", "Micro-Irrigation", "Organic Farming"],
+    activeInnovations: 52,
+    facultyMentors: 60,
+    studentsInvolved: 410,
+    badge: "Agri-Hub Lead"
+  },
+  {
+    id: "aiims-deoghar",
+    name: "AIIMS Deoghar",
+    type: "Apex Medical Institute",
+    location: "Deoghar, Jharkhand",
+    established: 2019,
+    incubationCenter: "Telemedicine & Rural Health Innovation Lab",
+    focusAreas: ["Tele-Diagnostics", "Maternal Nutrition", "Sickle Cell Screening", "Mobile Health"],
+    activeInnovations: 19,
+    facultyMentors: 24,
+    studentsInvolved: 140,
+    badge: "Health Innovation"
+  },
+  {
+    id: "ranchi-univ",
+    name: "Ranchi University",
+    type: "State Public University",
+    location: "Ranchi, Jharkhand",
+    established: 1960,
+    incubationCenter: "Tribal Studies & Social Innovation Hub",
+    focusAreas: ["Indigenous Languages", "Forest Produce Processing", "Community Engagement"],
+    activeInnovations: 26,
+    facultyMentors: 30,
+    studentsInvolved: 290,
+    badge: "Social Innovation"
+  },
+  {
+    id: "kolhan-univ",
+    name: "Kolhan University",
+    type: "State University",
+    location: "Chaibasa, West Singhbhum",
+    established: 2009,
+    incubationCenter: "Kolhan Grassroots Innovation Center",
+    focusAreas: ["Tribal Handicrafts", "Watershed Harvesting", "Rural Livelihood"],
+    activeInnovations: 14,
+    facultyMentors: 18,
+    studentsInvolved: 160,
+    badge: "Grassroots Partner"
+  }
+];
